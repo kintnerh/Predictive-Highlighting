@@ -68,7 +68,7 @@ def main():
     log_lines.append(f"Accuracy:  {class_metrics['accuracy']:.4f}")
     log_lines.append(f"Precision: {class_metrics['precision']:.4f}")
     log_lines.append(f"Recall:    {class_metrics['recall']:.4f}")
-    log_lines.append(f"F1 Score:  {class_metrics['f1']:.4f}")
+    log_lines.append(f"Positive-Class F1: {class_metrics['f1']:.4f}")
     log_lines.append(f"Confusion Matrix: TP={class_metrics['tp']}, FP={class_metrics['fp']}, FN={class_metrics['fn']}, TN={class_metrics['tn']}")
 
     #per-book ranking and NDCG evaluation
@@ -112,7 +112,7 @@ def main():
             'predicted_salience_score': round(prob, 4),
             'predicted_label': pred_label,
             'is_correct': bool(pred_label == true_label),
-            'token_overlap_with_target': token_eval
+            'self_overlap_sanity_check': token_eval
         })
 
     #save outputs
