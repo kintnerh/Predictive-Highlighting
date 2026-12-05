@@ -1,0 +1,69 @@
+WORK,SPLIT,quotes,author
+a doll's house,train,12,Henrik Ibsen
+a modest proposal,dev,5,Jonathan Swift
+a room with a view,dev,93,E. M.  Forster
+a study in scarlet,test,55,Arthur Conan Doyle
+a tale of two cities,train,149,Charles Dickens
+adventures of huckleberry finn,test,80,Mark Twain
+alice's adventures in wonderland,test,117,Lewis Carroll
+an inquiry into the nature and causes of the wealth of nations,train,29,Adam Smith
+anna karenina,test,139,graf Leo Tolstoy
+anne of green gables,train,145,L. M.  Montgomery
+autobiography of benjamin franklin,train,33,Benjamin Franklin
+carmilla,train,26,Joseph Sheridan Le Fanu
+cranford,train,17,Elizabeth Cleghorn Gaskell
+crime and punishment,dev,63,Fyodor Dostoyevsky
+don quixote,test,36,Miguel de Cervantes Saavedra
+dracula,train,212,Bram Stoker
+dubliners,train,41,James Joyce
+emma,train,131,Jane Austen
+frankenstein,train,20,Mary Wollstonecraft Shelley
+great expectations,train,144,Charles Dickens
+grimms' fairy tales,train,1,Jacob Grimm and Wilhelm Grimm
+gulliver's travels into several remote nations of the world,train,9,Jonathan Swift
+heart of darkness,train,132,Joseph Conrad
+"history of tom jones, a foundling",train,18,Henry Fielding
+leviathan,train,28,Thomas Hobbes
+little women,train,237,Louisa May Alcott
+metamorphosis,train,8,Franz Kafka
+middlemarch,dev,220,George Eliot
+moby dick,test,53,Herman Melville
+"narrative of the life of frederick douglass, an american slave",train,10,Frederick Douglass
+on liberty,train,61,John Stuart Mill
+on the origin of species by means of natural selection,test,6,Charles Darwin
+peter pan,train,119,J. M.  Barrie
+pride and prejudice,train,315,Jane Austen
+second treatise of government,test,13,John Locke
+sense and sensibility,test,119,Jane Austen
+the adventures of sherlock holmes,train,48,Arthur Conan Doyle
+the blue castle,dev,55,L. M.  Montgomery
+the brothers karamazov,train,112,Fyodor Dostoyevsky
+the complete works of william shakespeare,train,141,William Shakespeare
+the confessions of st. augustine,train,1,Saint of Hippo Augustine
+the divine comedy,train,6,Dante Alighieri
+the enchanted april,train,32,Elizabeth Von Arnim
+the expedition of humphry clinker,test,1,T.  Smollett
+the great gatsby,train,284,F. Scott  Fitzgerald
+the hound of the baskervilles,train,36,Arthur Conan Doyle
+the importance of being earnest,train,75,Oscar Wilde
+the kama sutra of vatsyayana,test,2,Vatsyayana
+the king in yellow,train,20,Robert W.  Chambers
+the legend of sleepy hollow,train,17,Washington Irving
+the odyssey,train,7,Homer
+the picture of dorian gray,train,537,Oscar Wilde
+the prince,train,17,NiccolÃ² Machiavelli
+the republic,train,46,Plato
+the scarlet letter,train,117,Nathaniel Hawthorne
+the souls of black folk,dev,32,W. E. B.  Du Bois
+the strange case of dr. jekyll and mr. hyde,train,19,Robert Louis Stevenson
+the time machine,test,50,H. G.  Wells
+the war of the worlds,train,37,H. G.  Wells
+the wonderful wizard of oz,train,44,L. Frank  Baum
+the yellow wallpaper,train,18,Charlotte Perkins Gilman
+through the looking-glass,test,68,Lewis Carroll
+thus spake zarathustra,train,6,Friedrich Wilhelm Nietzsche
+treasure island,train,56,Robert Louis Stevenson
+ulysses,train,138,James Joyce
+"walden, and on the duty of civil disobedience",train,1,Henry David Thoreau
+war and peace,train,85,graf Leo Tolstoy
+winnie-the-pooh,dev,37,A. A.  Milne
