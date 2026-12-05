@@ -1,0 +1,137 @@
+{
+  "collected": {
+    "rows": 6953,
+    "titles": 79,
+    "authors": 58,
+    "likes_min": 6,
+    "likes_median": 20.0,
+    "share_le10_likes_pct": 29.6
+  },
+  "accounting": {
+    "collected": 6953,
+    "located": 5289,
+    "not_located": 1515,
+    "duplicate_rows_dropped_by_pipeline": 104,
+    "never_processed": 45,
+    "never_processed_titles": [
+      "Calculus Made Easy",
+      "Spoon River Anthology",
+      "Tractatus Logico-Philosophicus"
+    ],
+    "sum_check": 6953,
+    "located_pct_of_unique_attempted": 77.7
+  },
+  "lowest_match_rate_titles": {
+    "Tractatus Logico-Philosophicus": [
+      34,
+      0,
+      0.0
+    ],
+    "Spoon River Anthology": [
+      10,
+      0,
+      0.0
+    ],
+    "Beowulf: An Anglo-Saxon Epic Poem": [
+      32,
+      0,
+      0.0
+    ],
+    "The Confessions of St. Augustine": [
+      43,
+      1,
+      0.02
+    ],
+    "The divine comedy": [
+      96,
+      6,
+      0.06
+    ],
+    "The Odyssey": [
+      93,
+      7,
+      0.08
+    ],
+    "Metamorphosis": [
+      46,
+      8,
+      0.17
+    ],
+    "The Prince": [
+      65,
+      17,
+      0.26
+    ],
+    "Don Quixote": [
+      132,
+      36,
+      0.27
+    ]
+  },
+  "analysis_set": {
+    "located_rows": 5289,
+    "non_english_removed": 11,
+    "cross_listing_duplicates_removed": 237,
+    "rows": 5041,
+    "works": 68,
+    "authors": 54,
+    "authors_with_multiple_works": 12
+  },
+  "per_work": {
+    "min": 1.0,
+    "median": 42.5,
+    "p90": 146.20000000000002,
+    "max": 537.0,
+    "top5_share_pct": 31.6,
+    "top5": {
+      "the picture of dorian gray": 537,
+      "pride and prejudice": 315,
+      "the great gatsby": 284,
+      "little women": 237,
+      "middlemarch": 220
+    },
+    "works_lt5": 5,
+    "works_lt10": 12
+  },
+  "quote_len": {
+    "tokens": {
+      "min": 2.0,
+      "median": 29.0,
+      "p90": 99.0,
+      "max": 759.0
+    },
+    "sentences": {
+      "min": 1.0,
+      "median": 1.0,
+      "p90": 5.0,
+      "max": 48.0
+    },
+    "multi_sentence_pct": 48.9,
+    "gt100_tokens_pct": 9.7
+  },
+  "likes_matched": {
+    "median": 19.0,
+    "le10_pct": 30.7
+  },
+  "tags_missing_pct": 57.5,
+  "after_context_empty_rows": 33,
+  "context_contamination": {
+    "sentences_checked": 77670,
+    "inside_another_quote": 10788,
+    "pct": 13.9
+  },
+  "split": {
+    "seed": 42,
+    "works": {
+      "dev": 7,
+      "test": 13,
+      "train": 48
+    },
+    "quotes": {
+      "dev": 505,
+      "test": 739,
+      "train": 3797
+    },
+    "authors_in_more_than_one_split": 7
+  }
+}
